@@ -1189,6 +1189,8 @@ header.scrolled {
   color: var(--text-dark-secondary);
   font-weight: 300;
   margin-top: 8px;
+  margin-bottom: 8px;
+
 }
 
 /* ==========================================================================
@@ -2320,4 +2322,14 @@ header.scrolled {
     flex-direction: column;
     gap: 12px;
   }
+}
+
+.view-site {
+  color: red;
+  text-decoration: underline;
+}
+
+.view-site:hover {
+  color: darkred; /* optional */
+  text-decoration: underline;
 }
